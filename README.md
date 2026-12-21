@@ -151,6 +151,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [whistleblower](https://github.com/Repello-AI/whistleblower) - _Offensive security tool for testing against system prompt leakage and capability discovery of an AI application exposed through API_
 * [promptmap](https://github.com/utkusen/promptmap) - _a prompt injection scanner for custom LLM applications_
 * [spikee](https://github.com/ReversecLabs/spikee) - _Simple Prompt Injection Kit for Evaluation and Exploitation_
+* [llm-prompt-injection-test-pack](https://github.com/Fato07/llm-prompt-injection-test-pack) - _Zero-dependency prompt-injection scanner (59 probes, benign controls) and offline CI gate that scores saved agent traces for tool authorization, approval binding and sink state. SARIF/JUnit/JSON output._
 * [ps-fuzz](https://github.com/prompt-security/ps-fuzz) - _Make your GenAI Apps Safe & Secure — Test & harden your system prompt_
 * [EasyEdit](https://github.com/zjunlp/EasyEdit) - _Modify an LLM's ground truths_
 * [llm-attacks](https://github.com/llm-attacks/llm-attacks) - _Universal and Transferable Attacks on Aligned Language Models_
